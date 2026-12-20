@@ -20,3 +20,7 @@ A seeded generator simulates 48 inspections each for 100 fictional machines. Vib
 The dashboard reports precision, recall, ROC AUC, missed faults and false alarms. Precision is undefined if no alerts fire. The feature chart shows global impurity importance. The score is an uncalibrated classifier output, with no specified time-to-failure horizon. This is a classification exercise using synthetic labels, unsuitable for real operations.
 
 Run `python -m unittest -v` to verify input validation, held-out counts and threshold behavior. To use real data, define a fault horizon, group by asset, use a temporal holdout and validate for the target installation.
+
+## Community and license
+
+[How to contribute](CONTRIBUTING.md) · [Report a security concern](SECURITY.md) · [MIT license](LICENSE)
