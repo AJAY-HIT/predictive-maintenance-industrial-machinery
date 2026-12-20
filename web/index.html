@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bearing Lab · Predictive maintenance</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><nav><strong>◉ &nbsp; Bearing Lab</strong><span>Industrial machinery · Synthetic data</span><a href="/docs">API ↗</a></nav></header>
+<main><small>Predictive maintenance</small><h1>Fault alert simulator</h1>
+<p>Test a fictional machine and compare the cost of stricter or looser alert thresholds.</p>
+<div class="grid"><section><h2>Sensor readings</h2><form id="inputs"></form>
+<div class="row presets"><button id="normal">Low wear</button><button id="high">High wear</button></div>
+<p id="status" role="status"></p></section>
+<section><div class="row"><small>Fault score</small><span id="flag" class="pill">Calculating…</span></div>
+<strong id="score">—</strong><div class="meter"><i id="level"></i><b id="cut"></b></div>
+<p class="note" id="threshold"></p><h2>Global feature importance</h2><div id="features"></div>
+<p class="note">Relative impurity reduction across the forest. These values describe the model as a whole, not individual causes.</p></section></div>
+<section><div class="row"><h2>Holdout results</h2><span class="pill">20 unseen machines · 960 samples</span></div>
+<div class="stats" id="metrics"></div><div class="scroll"><table><thead><tr><th>Actual outcome</th><th>Alert</th><th>No alert</th></tr></thead><tbody id="confusion"></tbody></table></div>
+<p class="note">Lower the threshold to catch more faults. Watch how many extra false alarms that creates.</p></section>
+<footer>Scores come from simulated inspections. They are uncalibrated and unsuitable for real maintenance decisions.</footer></main></body></html>
